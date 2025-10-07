@@ -1,0 +1,28 @@
+:root{
+  --glass-bg: rgba(255,255,255,0.6);
+}
+
+/* Decorative blurred blobs */
+.blob{
+  filter: blur(36px);
+  transform: scale(1.05);
+  z-index: 0;
+}
+
+/* glass card */
+.glass{
+  background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.55));
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+/* small utility for hero */
+@media (min-width: 768px){
+  .blob{filter: blur(48px)}
+}
+
+/* subtle focus states for inputs */
+input:focus, textarea:focus{
+  outline: none;
+  box-shadow: 0 4px 14px rgba(99,102,241,0.12);
+  border-color: rgba(99,102,241,0.6);
+}
